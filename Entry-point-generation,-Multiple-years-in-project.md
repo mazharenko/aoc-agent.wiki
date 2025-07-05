@@ -16,8 +16,11 @@ The rule is simple: any segment in a namespace identifier must fit the `YearXXXX
 
 To describe which year should be run by the agent, mention this year again anywhere in the project with the `[GenerateEntryPoint]` attribute
 
-
 ```cs
 [GenerateEntryPoint]
 public partial class Year2023;
 ```
+
+In addition, remove the default Program.cs file.
+
+Now the agent can be launched, because the entry point will be generated.

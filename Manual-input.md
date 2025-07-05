@@ -18,7 +18,6 @@ internal partial class Part1
 }
 ```
 
-
 ```cs
 [ManualInput]
 internal partial class Part1
@@ -46,5 +45,4 @@ internal partial class Part1
 }
 ```
 
-
-Tests generation is still supported, but `GenerateInputTests`-decorated test fixture requires empty input text files. 
+Tests generation is still supported, but `GenerateInputTests`-decorated test fixture requires empty input text files.

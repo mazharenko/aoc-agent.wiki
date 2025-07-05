@@ -2,7 +2,7 @@
 
 ## Building the Agent
 
-[Introduction](Introduction)
+[Usage](Usage)
 
 [Entry point generation, Single year in project](Entry-point-generation,-Single-year-in-project)\
 [Entry point generation, Multiple years in project](Entry-point-generation,-Multiple-years-in-project)\
@@ -11,7 +11,7 @@
 
 ## [Running the Agent](Running-the-Agent)
 
-## Generating Tests
+## [Generating Tests](Generating-Tests)
 
 ## Advanced features
 
